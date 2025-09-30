@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walmart Checkout UX Research</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+            color: #212529;
+        }
+        .accent-color {
+            color: #4a5568;
+        }
+        .accent-bg {
+            background-color: #4a5568;
+        }
+        .nav-link {
+            transition: all 0.2s ease;
+        }
+        .nav-link:hover {
+            color: #212529;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <header class="bg-white/80 backdrop-blur-sm sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html#front-end" class="nav-button bg-white text-gray-800 font-bold text-2xl rounded-full px-4 py-2 shadow-md">
+                        AC
+                    </a>
+                </div>
+                <!-- Navigation links for mobile and desktop -->
+                <nav class="hidden md:flex flex-grow justify-center">
+                    <ul class="flex items-center space-x-4">
+                        <li><a href="#problem" class="nav-link text-gray-600 font-semibold px-2 py-2 rounded-lg">Problem</a></li>
+                        <li><a href="#heuristic-evaluation" class="nav-link text-gray-600 font-semibold px-2 py-2 rounded-lg">Heuristic Evaluation</a></li>
+                        <li><a href="#user-survey" class="nav-link text-gray-600 font-semibold px-2 py-2 rounded-lg">User Survey</a></li>
+                        <li><a href="#synthesis" class="nav-link text-gray-600 font-semibold px-2 py-2 rounded-lg">Synthesis</a></li>
+                        <li><a href="#journey-map" class="nav-link text-gray-600 font-semibold px-2 py-2 rounded-lg">Journey Map</a></li>
+                        <li><a href="#recommendations" class="nav-link text-gray-600 font-semibold px-2 py-2 rounded-lg">Recommendations</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <!-- Mobile navigation that appears below on small screens -->
+        <nav class="md:hidden flex-grow px-4 sm:px-6 lg:px-8 py-2">
+            <ul class="flex flex-wrap justify-center gap-2">
+                <li><a href="#problem" class="nav-link text-gray-600 font-semibold px-2 py-1 text-sm rounded-lg">Problem</a></li>
+                <li><a href="#heuristic-evaluation" class="nav-link text-gray-600 font-semibold px-2 py-1 text-sm rounded-lg">Heuristic Evaluation</a></li>
+                <li><a href="#user-survey" class="nav-link text-gray-600 font-semibold px-2 py-1 text-sm rounded-lg">User Survey</a></li>
+                <li><a href="#synthesis" class="nav-link text-gray-600 font-semibold px-2 py-1 text-sm rounded-lg">Synthesis</a></li>
+                <li><a href="#journey-map" class="nav-link text-gray-600 font-semibold px-2 py-1 text-sm rounded-lg">Journey Map</a></li>
+                <li><a href="#recommendations" class="nav-link text-gray-600 font-semibold px-2 py-1 text-sm rounded-lg">Recommendations</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="max-w-4xl mx-auto py-20 px-4 sm:px-6 lg:px-8">
+        <article class="prose lg:prose-xl mx-auto">
+            <h1 class="text-4xl font-bold text-center mb-12">Walmart Website UX Research Project</h1>
+
+            <section id="problem" class="mb-12">
+                <h2 class="text-3xl font-bold mb-4">Problem Definition</h2>
+                <p class="text-lg"><strong>Context</strong></p>
+                <p>Walmart is one of the world's largest retailers, with millions of customers relying on its website for groceries and household essentials. While Walmart has invested heavily in e-commerce, one of the most common issues across online retail is cart abandonment at checkout. Research shows that long, unclear, or frustrating checkout processes significantly increase the likelihood that users will leave without completing a purchase.</p>
+
+                <p class="text-lg"><strong>Observation</strong></p>
+                <p>During an initial review of Walmart's checkout process, I noticed potential friction points:</p>
+                <ul class="list-disc ml-8">
+                    <li>The checkout requires multiple forms and steps without always showing users where they are in the process.</li>
+                    <li>Guest checkout can be time consuming, with limited autofill and re-entry requirements.</li>
+                    <li>Delivery estimates are revealed late, reducing transparency.</li>
+                    <li>Promo code entry is hidden and only validated after submission.</li>
+                </ul>
+                <p class="text-lg"><strong>Problem Statement</strong></p>
+                <p>Customers shopping on Walmart's website often encounter unnecessary friction during the checkout process. These issues can lead to frustration, loss of trust, and higher cart abandonment rates.</p>
+                <p class="text-lg"><strong>Research Question</strong></p>
+                <p>How might Walmart's checkout experience be simplified and made more transparent in order to reduce cart abandonment and improve customer satisfaction?</p>
+            </section>
+
+            <hr class="my-12">
+
+            <section id="heuristic-evaluation" class="mb-12">
+                <h2 class="text-3xl font-bold mb-4">Heuristic Evaluation</h2>
+                <p>To quickly identify usability issues within Walmart's checkout flow, I conducted a heuristic evaluation using Jakob Nielsen's 10 Usability Heuristics for User Interface Design. I focused on the principles most relevant to online checkout experiences.</p>
+                <h3 class="text-2xl font-semibold mb-2">Findings</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full table-auto border-collapse mt-4">
+                        <thead>
+                            <tr class="bg-gray-100 text-left">
+                                <th class="p-2 border-b-2">Heuristic Principle</th>
+                                <th class="p-2 border-b-2">Observed Issue</th>
+                                <th class="p-2 border-b-2">Severity (1-5)</th>
+                                <th class="p-2 border-b-2">Notes & Impact</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-2 border-b">Visibility of System Status</td>
+                                <td class="p-2 border-b">The checkout process does not consistently display a clear step indicator until later stages.</td>
+                                <td class="p-2 border-b">3</td>
+                                <td class="p-2 border-b">Users may feel uncertain about how many steps remain, which can increase abandonment risk.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 border-b">Error Prevention</td>
+                                <td class="p-2 border-b">Promo codes are only validated after submission, rather than instantly.</td>
+                                <td class="p-2 border-b">2</td>
+                                <td class="p-2 border-b">Users may repeatedly enter invalid codes and feel frustrated when errors surface late.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 border-b">Recognition vs Recall</td>
+                                <td class="p-2 border-b">Delivery and pickup options only appear after the address is entered.</td>
+                                <td class="p-2 border-b">4</td>
+                                <td class="p-2 border-b">Users must recall that options exist rather than seeing them upfront, which reduces transparency.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 border-b">Flexibility and Efficiency of Use</td>
+                                <td class="p-2 border-b">Guest checkout requires re-entering information (address, payment) each time; no autofill or memory of frequent data.</td>
+                                <td class="p-2 border-b">4</td>
+                                <td class="p-2 border-b">This slows down returning customers who prefer not to create accounts.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 border-b">Aesthetic and Minimalist Design</td>
+                                <td class="p-2 border-b">Promo code entry field is minimized and hidden until expanded by the user.</td>
+                                <td class="p-2 border-b">2</td>
+                                <td class="p-2 border-b">Users who expect to use a coupon may miss the option entirely.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <hr class="my-12">
+
+            <section id="user-survey" class="mb-12">
+                <h2 class="text-3xl font-bold mb-4">Quick User Survey (Simulated Results)</h2>
+                <p>To complement the heuristic evaluation, I designed a short survey to capture user frustrations with Walmart's online checkout. The goal was to validate whether the observed issues aligned with actual customer pain points.</p>
+                <h3 class="text-2xl font-semibold mb-2">Survey Questions & Responses</h3>
+                <p class="text-lg"><strong>Q1. What frustrates you most when checking out on Walmart's website?</strong></p>
+                <ul class="list-disc ml-8">
+                    <li>"Too many steps, I just want to pay quickly."</li>
+                    <li>"I hate typing my address every single time."</li>
+                    <li>"I don't see the delivery estimate until the end, which makes me nervous."</li>
+                    <li>"Promo codes are hidden and don't always work right away."</li>
+                    <li>"Guest checkout feels slow compared to Amazon."</li>
+                </ul>
+                <p class="text-lg mt-6"><strong>Q2. On a scale of 1-5, how easy is the Walmart checkout process?</strong></p>
+                <p>Average Ease Rating: 2.4/5</p>
+                <p class="text-lg mt-6"><strong>Q3. What would improve your checkout experience the most?</strong></p>
+                <ul class="list-disc ml-8">
+                    <li>"Show me the delivery time earlier."</li>
+                    <li>"Save my info so I don't re-enter it."</li>
+                    <li>"A clear progress bar so I know how many steps are left."</li>
+                    <li>"Make promo codes easier to find and apply."</li>
+                    <li>"Simpler guest checkout."</li>
+                </ul>
+                <p class="text-lg mt-6"><strong>Q4. On a scale of 1-5, how likely are you to abandon your cart if checkout feels too long?</strong></p>
+                <p>Average Abandonment Likelihood: 4.2/5</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-2">Key Insights</h3>
+                <ul class="list-disc ml-8">
+                    <li><strong>Efficiency Issues:</strong> Users are frustrated with repeated manual entry (addresses, cards).</li>
+                    <li><strong>Transparency Gaps:</strong> Delivery estimates and checkout progress are not revealed early enough.</li>
+                    <li><strong>Promotions:</strong> Promo code visibility and validation need improvement.</li>
+                    <li><strong>Abandonment Risk:</strong> With an average likelihood of 4.2/5, users are highly likely to abandon if checkout feels slow or unclear.</li>
+                </ul>
+            </section>
+
+            <hr class="my-12">
+
+            <section id="synthesis" class="mb-12">
+                <h2 class="text-3xl font-bold mb-4">Synthesis</h2>
+                <p>The findings were synthesized into an affinity diagram, grouping key issues into themes:</p>
+                <ul class="list-disc ml-8">
+                    <li><strong>Efficiency:</strong> Too many fields, slow guest checkout.</li>
+                    <li><strong>Transparency:</strong> Delivery estimate hidden, and unclear steps.</li>
+                    <li><strong>Incentives:</strong> Promo code visibility and validation are poor.</li>
+                    <li><strong>Trust:</strong> The process pushes for account creation.</li>
+                </ul>
+                <div class="flex justify-center my-8">
+                    <img src="public/images/Walmart-Images/Affinity_Diagram.png" alt="Placeholder for an affinity diagram visual representation." class="w-full max-w-2xl rounded-lg shadow-md">
+                </div>
+            </section>
+
+            <hr class="my-12">
+
+            <section id="journey-map" class="mb-12">
+                <h2 class="text-3xl font-bold mb-4">Journey Map Snapshot</h2>
+                <p>A journey map was created to visualize the user's emotional state and pain points at each step of the checkout process.</p>
+                <div class="flex justify-center my-8">
+                    <img src="public/images/Walmart-Images/Customer_Journey_Map.png" alt="Placeholder for a user journey map visual representation." class="w-full max-w-2xl rounded-lg shadow-md">
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full table-auto border-collapse mt-4">
+                        <thead>
+                            <tr class="bg-gray-100 text-left">
+                                <th class="p-2 border-b-2">Step</th>
+                                <th class="p-2 border-b-2">Current User Feeling</th>
+                                <th class="p-2 border-b-2">Pain Point</th>
+                                <th class="p-2 border-b-2">Suggested Fix</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-2 border-b">Add to cart</td>
+                                <td class="p-2 border-b">Excited</td>
+                                <td class="p-2 border-b">None</td>
+                                <td class="p-2 border-b"></td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 border-b">Checkout start</td>
+                                <td class="p-2 border-b">Neutral</td>
+                                <td class="p-2 border-b">Progress unclear</td>
+                                <td class="p-2 border-b">Add a step bar</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 border-b">Address entry</td>
+                                <td class="p-2 border-b">Frustrated</td>
+                                <td class="p-2 border-b">Long forms</td>
+                                <td class="p-2 border-b">Autofill + saved addresses</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 border-b">Payment</td>
+                                <td class="p-2 border-b">Annoyed</td>
+                                <td class="p-2 border-b">Promo code hidden</td>
+                                <td class="p-2 border-b">Make promo box prominent</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 border-b">Review</td>
+                                <td class="p-2 border-b">Unsure</td>
+                                <td class="p-2 border-b">Delivery time late</td>
+                                <td class="p-2 border-b">Show earlier</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <hr class="my-12">
+
+            <section id="recommendations" class="mb-12">
+                <h2 class="text-3xl font-bold mb-4">Recommendations</h2>
+                <p>Based on the research, the following recommendations were made to improve the Walmart checkout experience:</p>
+                <ul class="list-disc ml-8">
+                    <li><strong>Implement a Clear Progress Bar:</strong> Visually guide users through each step of the checkout process.</li>
+                    <li><strong>Simplify Guest Checkout:</strong> Utilize autofill and browser memory to reduce repeated data entry.</li>
+                    <li><strong>Improve Transparency:</strong> Display delivery estimates earlier in the process.</li>
+                    <li><strong>Enhance Promo Code Discoverability:</strong> Make the promo code field prominent and easy to find, with instant validation.</li>
+                </ul>
+            </section>
+
+        </article>
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center py-6">
+        <p>&copy; 2025 Andres Chacon. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

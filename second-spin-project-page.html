@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second Spin Case Study</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa; /* Light gray background */
+            color: #212529; /* Charcoal text */
+        }
+        .accent-color {
+            color: #4a5568; /* Muted teal/slate accent */
+        }
+        .accent-bg {
+            background-color: #4a5568;
+        }
+        .nav-button {
+            transition: all 0.3s ease;
+        }
+        .nav-button:hover {
+            transform: translateY(-2px);
+            background-color: #e9ecef; /* Slightly darker white on hover */
+        }
+        .project-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+        }
+        .scrollable-container {
+            display: flex;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            scroll-snap-type: x mandatory;
+            gap: 1rem;
+            padding-bottom: 1rem;
+        }
+        .scrollable-item {
+            flex: 0 0 auto;
+            width: 85%; /* Adjust width for mobile view */
+            scroll-snap-align: center;
+        }
+        @media (min-width: 768px) {
+            .scrollable-item {
+                width: 45%; /* Adjust width for desktop view */
+            }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar for Project Page -->
+    <header class="bg-white/80 backdrop-blur-sm sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Back to Portfolio Link -->
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="nav-button bg-white text-gray-800 font-bold text-2xl rounded-full px-4 py-2 shadow-md">
+                        &larr; Back
+                    </a>
+                </div>
+                <!-- Project Navigation -->
+                <nav class="hidden md:flex flex-grow justify-center">
+                    <div class="flex items-baseline space-x-4">
+                        <!-- <a href="#overview" class="nav-button text-gray-700 font-semibold px-4 py-2 rounded-full">Overview</a> -->
+                        <a href="#competitive-analysis" class="nav-button text-gray-700 font-semibold px-4 py-2 rounded-full">Competitive Analysis</a>
+                        <a href="#interviews-surveys" class="nav-button text-gray-700 font-semibold px-4 py-2 rounded-full">Research</a>
+                        <a href="#project-structure" class="nav-button text-gray-700 font-semibold px-4 py-2 rounded-full">Project Structure</a>
+                        <a href="#prototyping" class="nav-button text-gray-700 font-semibold px-4 py-2 rounded-full">Prototyping</a>
+                        <a href="#conclusion" class="nav-button text-gray-700 font-semibold px-4 py-2 rounded-full">Conclusion</a>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
+
+        <!-- Header Section -->
+        <section id="overview" class="text-center">
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight accent-color">Second Spin</h1>
+            
+            <div class="mt-8 text-center flex flex-wrap justify-center space-y-2 md:space-y-0 md:space-x-8">
+                <p class="text-gray-700 font-semibold">Client: <span class="font-normal">Entrepreneur Seller</span></p>
+                <p class="text-gray-700 font-semibold">Sector: <span class="font-normal">E-commerce</span></p>
+                <p class="text-gray-700 font-semibold">Project Role: <span class="font-normal">UX/UI Designer</span></p>
+                <p class="text-gray-700 font-semibold">Time: <span class="font-normal">3 Months</span></p>
+            </div>
+        </section>
+
+        <!-- Competitive Analysis Section -->
+        <section id="competitive-analysis" class="mt-20">
+            <h2 class="text-3xl font-bold tracking-tight text-center">Competitive Analysis</h2>
+            <p class="mt-6 text-lg text-gray-600 leading-8 text-left">
+                Second Spin is an eco-friendly marketplace for buying and selling secondhand clothing that is easy to use. It guarantees confidence, usability, and interesting interactions while streamlining secondhand shopping and promoting circular fashion.
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Objective</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                Evaluate existing secondhand marketplaces such as Vinted, Depop, and Poshmark to identify their strengths, weaknesses, and areas for improvement. By understanding the competitive landscape, the goal was to uncover opportunities to design a more seamless, trustworthy, and engaging user experience for secondhand fashion enthusiasts.
+            </p>
+                <h3 class="text-2xl font-bold tracking-tight mt-12">Approach</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                Our competitive analysis involved a systematic comparison of key features offered by existing secondhand marketplaces, focusing on the following areas: User Interface & Experience, Listing & Selling Process, Search & Filtering Capabilities, and Trust & Security Features.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">User Interface & Experience</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+               Examined the overall layout, navigation, and intuitiveness of the interfaces.
+                Assessed how well these platforms balance aesthetics with usability for both buyers and sellers.</p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                <strong>- Listing & Selling Process:</strong> Evaluated how easy or complex it is for users to list items, including photo uploads, description input, and pricing recommendations.
+                Reviewed whether platforms provide AI-driven auto-filling, price suggestions, or other enhancements to simplify the selling process.
+            </p>
+            <p  class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                <strong>- Search & Filtering Capabilities:</strong> Analyzed the effectiveness of search algorithms and filtering options to help users find items based on size, brand, price range, or condition.
+                Assessed how well search personalization and AI recommendations improve the shopping experience.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+	            <strong>- Trust & Security Features:</strong> Reviewed customer reviews, ratings, and dispute resolution mechanisms to see how well trust is fostered within the community
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Findings</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                Through this analysis, we identified key strengths and weaknesses in existing secondhand marketplaces. We found strengths in their large user base and social commerce features, but identified weaknesses in their time-consuming listing processes, limited trust signals, poor search capabilities, and a lack of sustainability incentives.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Strengths of Existing Platforms</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                Large, established user base with an active community of buyers and sellers. Social commerce features such as follower systems, likes, and comments, increasing engagement.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Weaknesses Identified</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+               <strong>- Listing Process:</strong> Many platforms require manual data entry, making selling time-consuming and discouraging users from listing frequently.</p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                <strong>- Limited trust signals:</strong> Some users hesitate to purchase due to scam risks, lack of seller verification, and weak buyer protection policies.
+            </p>
+            <p  class="mt-4 text-lg text-gray-600 leading-8 text-left">
+               <strong>- Poor search and filtering capabilities:</strong> Users struggle to find specific brands, styles, or conditions due to limited filtering and inefficient recommendation engines.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+	            <strong>- Lack of sustainability incentives:</strong> While secondhand shopping promotes sustainability, few platforms offer gamification or impact tracking to motivate eco-conscious buyers.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Impact on Design</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                The insights gained from this competitive analysis directly influenced the development of Second Spin, leading to:
+            </p>
+            <p  class="mt-4 text-lg text-gray-600 leading-8 text-left">
+               <strong>- Enhanced Listing Experience:</strong> AI-powered image recognition auto-fills product details, reducing listing time. Intuitive, guided listing flow simplifies uploading and pricing items.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+	            <strong>- Refined Search & Personalized Recommendations:</strong> Smart filtering options based on size, brand, condition, price range, and user preferences. AI-driven product recommendations suggest relevant items based on browsing and purchase history.
+            </p>
+            <!-- SWOT Analysis Image Placeholder -->
+            <div class="mt-8 flex justify-center">
+                <div class="h-128 w-full md:w-3/4 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/SWOT_Analysis_SS.png" alt="Swot Analysis" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Interviews & Surveys Section -->
+        <section id="interviews-surveys" class="mt-20">
+            <h2 class="text-3xl font-bold tracking-tight text-center">Interviews & Surveys</h2>
+            <p class="mt-6 text-lg text-gray-600 leading-8 text-left">
+                To ensure a user centered approach in the development of Second Spin, I conducted a combination of qualitative and quantitative research activities to uncover key pain points and preferences of secondhand shoppers and sellers. This research was essential in designing a marketplace that is intuitive, secure, and engaging.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Interviews</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                Engaged in one on one interviews with five active secondhand buyers and sellers to gain deeper insights into their motivations, frustrations, and experiences with existing resale platforms. These sessions provided valuable context on the barriers preventing users from engaging more frequently with secondhand marketplaces.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Surveys</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                An online survey was distributed to 20 participants, targeting a diverse mix of shoppers and sellers who use platforms like Vinted, Depop, and Poshmark. The survey aimed to validate findings from the interviews and gather broader data on user needs and preferences.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Key Questions Explored</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - What are your primary reasons for buying or selling secondhand fashion?
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - What challenges have you encountered when listing or purchasing items?
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - How important is seller verification and buyer protection when making a purchase?
+            </p>
+            <p  class="mt-4 text-lg text-gray-600 leading-8 text-left">
+               - What features do you wish secondhand marketplaces offered to improve the experience?
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+	            - Would you be more inclined to shop secondhand if offered sustainability insights?
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Findings from Research & Pain Points</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                Through qualitative and quantitative analysis, we identified several core pain points and user needs:
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                <strong>- Difficult listing process:</strong> Many sellers find it time-consuming and tedious to upload photos, write descriptions, and price items competitively.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                <strong>- Trust issues in peer to peer selling:</strong> Buyers hesitate to purchase due to concerns about item authenticity, misrepresented conditions, and scams.
+            </p>
+            <p  class="mt-4 text-lg text-gray-600 leading-8 text-left">
+               <strong>- Limited personalization in search & recommendations:</strong> Shoppers struggle to find relevant items quickly due to poor filtering and generic recommendations.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+	            <strong>- Sustainability interest but lack of engagement tools:</strong> Many users are motivated by sustainability but wish for more transparency on their environmental impact.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">User Needs</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - Faster, automated listing tools to simplify the selling process.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - Verified seller badges & buyer protection to build trust and reduce scam risks.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - AI powered smart filters & personalized recommendations to make finding the right items easier.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Goals</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                The insights gathered from user research shaped the core objectives of Second Spin, ensuring that the platform provides a seamless and engaging experience for both buyers and sellers.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                <strong>Primary Goal:</strong> To create a trustworthy, intuitive, and efficient secondhand marketplace that makes buying and selling seamless and rewarding.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                <strong>Secondary Goals:</strong> 
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - Enhance listing efficiency by introducing AI-powered tools for image recognition, auto-filled descriptions, and dynamic price suggestions.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - Build user trust through verified sellers, secure in-app messaging, and buyer protection policies.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - Refine search and discovery with personalized recommendations, advanced filtering, and wish list notifications.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - Promote sustainability by integrating a Sustainability Impact Tracker, allowing users to visualize their environmental contributions when shopping secondhand.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                By aligning the design of Second Spin with user needs and expectations, the platform ensures that both buyers and sellers feel confident, engaged, and motivated to participate in the circular fashion economy.
+            </p>
+            <!-- User Personas Image Placeholders -->
+
+            <h3 class="text-2xl font-bold tracking-tight mt-12">User Personas</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                Using the quantitative and qualitative data from surveys and interviews, we identified key user needs, including that 75% of sellers found listing items too tedious, while 68% of buyers hesitated due to trust concerns. Additionally, 80% of participants expressed a desire for better filtering and search tools, and 65% were interested in sustainability tracking. These insights directly shaped the priorities for Second Spin, focusing on streamlined listing tools, trust-building features, AI-enhanced search, and sustainability engagement to create a seamless and rewarding secondhand shopping experience.
+            </p>
+            <div class="mt-8 scrollable-container">
+                <div class="scrollable-item h-128 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/User_Persona1.png" alt="User Persona 1" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+                <div class="scrollable-item h-128 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/User_Personas2.png" alt="User Persona 2" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+                <div class="scrollable-item h-128 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/User_Personas3.png" alt="User Persona 3" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+            </div>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Quantitative & Qualitative Data</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                To ensure the design of Second Spin aligned with real user needs, we conducted extensive research through both quantitative data from surveys and qualitative insights from interviews. This comprehensive approach allowed us to identify user pain points, preferences, and opportunities for improvement, ultimately shaping a platform that enhances the secondhand shopping experience.
+            </p>
+            <!-- Data Image Placeholder -->
+            <div class="mt-8 flex justify-center">
+                <div class="h-96 w-full md:w-3/4 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/SeconsSpinData.png" alt="Second Spin Data" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+            </div>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Purpose & Impact</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                This mixed method approach was instrumental in bridging the gap between user expectations and existing solutions. The collected data directly informed key design decisions, ensuring Second Spin:
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - Delivers a seamless, AI powered listing experience that eliminates unnecessary manual entry.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - Increases trust in transactions through buyer protection and secure messaging.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - Enhances search and filtering capabilities to help buyers find relevant items more efficiently.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - Empowers eco conscious shopping by providing clear visibility into sustainability impact.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                - Fosters a sense of community through interactive features like following sellers and wish list alerts.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                By combining statistical trends with qualitative insights, we crafted a platform strategy that not only addresses functional requirements but also resonates emotionally with users, creating a safe, engaging, and impactful secondhand shopping experience.
+            </p>
+        </section>
+
+        <!-- Project Structure Section -->
+        <section id="project-structure" class="mt-20">
+            <h2 class="text-3xl font-bold tracking-tight text-center">Project Structure</h2>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Roadmap</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                The roadmap outlines the structured progression of Second Spin, from user research and wireframing to prototyping, testing, and deployment. It ensures alignment with user needs and business goals while maintaining a scalable and adaptable development process.
+            </p>
+            <!-- Roadmap Image Placeholder -->
+            <div class="mt-8 flex justify-center">
+                <div class="h-96 w-full md:w-3/4 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/11.png" alt="Roadmap" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+            </div>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Customer Journey Map</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                The customer journey map illustrates a buyer’s and seller’s experience within the platform, identifying key touch points such as onboarding, listing an item, making a purchase, and postsale interactions. This visualization helps refine the user experience by highlighting pain points and opportunities for improvement.
+            </p>
+            <!-- Customer Journey Map Image Placeholder -->
+            <div class="mt-8 flex justify-center">
+                <div class="h-96 w-full md:w-3/4 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/10.png" alt="Second Spin Customer Journey Map" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+            </div>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Sitemap</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                The sitemap structures the platform’s navigation and information architecture, ensuring that users can easily access core features like home, search, listings, profile management, and sustainability tracking. A streamlined structure minimizes cognitive load and improves usability, searchability, and discoverability.
+            </p>
+            <!-- Sitemap Image Placeholder -->
+            <div class="mt-8 flex justify-center">
+                <div class="h-65 w-full md:w-3/4 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                     <img src="public/images/Second-Spin-Images/User Flow Second Spin.jpg" alt="User Flow Second Spin" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+            </div>
+        </section>
+        
+        <!-- Prototyping Section -->
+        <section id="prototyping" class="mt-20">
+            <h2 class="text-3xl font-bold tracking-tight text-center">Prototyping</h2>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Low Fidelity Prototype</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                The low fidelity wireframes served as the initial blueprint for Second Spin, outlining the fundamental user journey for both buyers and sellers in a second hand marketplace. These prototypes, created in Figma, helped visualize key interactions before focusing on detailed aesthetics and micro interactions.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Key Aspects of Low-Fidelity Prototypes:</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+               <strong>- Basic Layout & Navigation:</strong>The early wireframes structured the app around essential sections, including Home Page, Search & Filters, Product Listings, Item Details, and User Profiles. This ensured a straightforward, intuitive browsing and shopping experience.</p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                <strong>- Buyer & Seller Journey Mapping:</strong> The wireframes outlined the core actions for both buyers (browsing, adding to cart, checkout, tracking orders) and sellers (listing items, managing sales, communicating with buyers).
+            </p>
+            <p  class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                <strong>- Listing & Transaction Flow:</strong> A simplified listing creation process was mapped out, enabling sellers to upload images, set prices, and add product details with minimal friction.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+	            <strong>- Category Based Marketplace:</strong> The initial structure included pre-defined categories (e.g., clothing, electronics, books, and home goods), making it easy for users to navigate the platform.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+	            <strong>- Messaging & Notifications:</strong> Basic wireframes also included a chat feature to facilitate secure buyer-seller communication and real-time notifications for updates on orders, offers, and messages.
+            </p>
+             <!-- Low Fidelity Images Placeholder -->
+            <div class="mt-8 scrollable-container">
+                <div class="scrollable-item h-128 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/21.png" alt="Home Page" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+                <div class="scrollable-item h-128 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/20.png" alt="Product Page" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+                <div class="scrollable-item h-128 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/19.png" alt="Filters & Search Result" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+            </div>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">High Fidelity Prototype</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                After validating user flows with low fidelity prototypes, high fidelity designs were created with refined UI elements, branding, and interactive components to enhance the overall usability and visual appeal.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Key Aspects of High-Fidelity Prototypes:</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+               <strong>- Polished UI & Branding:</strong>The buyer dashboard featured personalized recommendations, and wish lists, while the seller dashboard displayed sales analytics, and order management.</p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                <strong>- Interactive Buyer & Seller Interfaces: </strong> The wireframes outlined the core actions for both buyers (browsing, adding to cart, checkout, tracking orders) and sellers (listing items, managing sales, communicating with buyers).
+            </p>
+            <p  class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                <strong>- Advanced Search & Filtering:</strong> High-fidelity designs included a robust search bar, category based browsing, and dynamic filtering options to help users find items efficiently.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+	            <strong>- Social & Community Features:</strong> Enhanced wireframes introduced features like seller ratings, buyer reviews, and a "Featured Listings" section to improve engagement and credibility.
+            </p>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+	            <strong>- Optimized Notifications & Messaging:</strong> The in app messaging system was enhanced with secure chat, ensuring smooth buyer-seller communication.
+            </p>
+            <!-- High Fidelity Images Placeholder -->
+            <div class="mt-8 scrollable-container">
+                <div class="scrollable-item h-128 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/24.png" alt="Home Page High Fidelity" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+                <div class="scrollable-item h-128 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/23.png" alt="Product & Browse Page High Fidelity" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+                <div class="scrollable-item h-128 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/22.png" alt="Filters & Search Pages High Fidelity" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+            </div>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">User Testing</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                Through usability testing, it became evident that buyers value intuitive browsing, seamless checkout, and personalized recommendations, while sellers prioritize ease of listing and transaction security. Aligning these different needs into a cohesive experience was a crucial design challenge.
+            </p>
+            <!-- User Testing Images Placeholder -->
+            <div class="mt-8 scrollable-container">
+                <div class="scrollable-item h-128 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/34.png" alt="User Testing 1" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+                <div class="scrollable-item h-128 bg-gray-200 flex items-center justify-center text-gray-500 rounded-xl">
+                    <img src="public/images/Second-Spin-Images/40.png" alt="User Testing 1" class="w-full h-full object-cover rounded-t-xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusion Section -->
+        <section id="conclusion" class="mt-20">
+            <h2 class="text-3xl font-bold tracking-tight text-center">Conclusion</h2>
+            <p class="mt-6 text-lg text-gray-600 leading-8 text-left">
+                Second Spin is a significant step toward creating a sustainable and user friendly second hand marketplace. While existing resale platforms facilitate buying and selling used goods, they often lack features that prioritize user trust and an engaging shopping experience. This project effectively addresses these gaps by integrating intuitive navigation, personalized recommendations, and secure buyer seller interactions, all guided by user centered design principles, usability testing, and iterative refinements.
+            </p>
+            <p class="mt-6 text-lg text-gray-600 leading-8 text-left">
+                However, building a truly efficient and engaging platform requires more than just an intuitive interface. It demands a robust ecosystem that balances trust, transparency, and usability, ensuring that users both buyers and sellers can participate with confidence. The challenge remains in perfecting the intersection between accessibility, security, and engagement while encouraging sustainable consumption habits.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">More Time & Resources</h3>
+            <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                With additional time and resources, Second Spin could be further enhanced by:
+            </p>
+            <ul class="mt-4 text-lg text-gray-600 leading-8 text-left space-y-2">
+                <li><strong>- Developing advanced personalization & AI-driven recommendations:</strong> Implementing machine learning algorithms to analyze user behavior and preferences, providing tailored product suggestions. </li>
+                <li><strong>- Enhancing trust & security features:</strong> Introducing verified seller badges and identity verification to enhance credibility. </li>
+                <li><strong>- Expanding social & community-driven engagement:</strong> Incorporating a social selling experience with user reviews, wish lists, and seller ratings. </li>
+                <li><strong>- Developing a seamless multi-platform experience:  </strong> Introducing progressive web app (PWA) features for an app-like experience without requiring downloads. </li>
+            </ul>
+             <p class="mt-4 text-lg text-gray-600 leading-8 text-left">
+                By integrating these features, Second Spin could further revolutionize second hand shopping, making it not only more accessible and engaging but also a trusted platform that fosters sustainable commerce.
+            </p>
+            <h3 class="text-2xl font-bold tracking-tight mt-12">Learning Outcomes</h3>
+            <ul class="mt-4 text-lg text-gray-600 leading-8 text-left space-y-2">
+                <li><strong>#1 Trust & Transparency are Key to a Successful Marketplace:</strong> Building a successful resale platform requires more than just a functional transaction system, it necessitates trust between buyers and sellers. Features like user reviews, verified sellers, and secure payments are crucial for fostering confidence in second-hand transactions.</li>
+                <li><strong>#2 Streamlining the Selling Experience Increases Adoption:</strong> For sellers, ease of listing and transaction management directly impacts participation. Ensuring a simple, guided listing process with intuitive tools for tracking sales and communicating with buyers was a critical takeaway in optimizing engagement.</li>
+                <li><strong>#3 User-Centered Design is Essential for Adoption & Retention:</strong> Through usability testing, it became evident that buyers value intuitive browsing, seamless checkout, and personalized recommendations, while sellers prioritize ease of listing and transaction security. Aligning these different needs into a cohesive experience was a crucial design challenge.</li>
+                <li><strong>#4 Scaling a Marketplace Requires Continuous Refinement:</strong> Marketplaces evolve based on user behavior, requiring ongoing iteration to stay relevant. Features like AI-driven recommendations, optimized search filters, and expanded payment options can significantly enhance user retention over time.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center py-6">
+        <p>&copy; 2025 Andres Chacon. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

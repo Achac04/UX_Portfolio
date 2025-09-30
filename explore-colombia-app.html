@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Colombia - UX/UI Case Study</title>
+    <!-- Use the Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lobster&family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define custom font families */
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #000000;
+        }
+        .font-lobster {
+            font-family: 'Lobster', cursive;
+        }
+        .font-roboto {
+            font-family: 'Roboto', sans-serif;
+        }
+        .font-poppins {
+            font-family: 'Poppins', sans-serif;
+        }
+        .font-montserrat {
+            font-family: 'Montserrat', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white antialiased">
+    <!-- Main container for the entire presentation, using flexible padding for responsiveness -->
+    <div class="relative container mx-auto px-4 py-16 sm:px-8 lg:px-16">
+
+        <!-- Back Button -->
+        <a href="index.html" class="absolute top-6 left-6 md:top-12 md:left-2 z-10 bg-gray-100 hover:bg-gray-200 text-black font-bold py-2 px-4 rounded-full border-2 border-black border-opacity-30 transition-colors duration-200">
+            &larr; Back
+        </a>
+
+        <!-- Header Section -->
+        <header class="text-center mb-12">
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold text-black mb-4 leading-tight">Explore Colombia App</h1>
+            <p class="text-lg md:text-xl text-gray-700 max-w-3xl mx-auto">
+                A UX/UI case study showcasing the design decisions for a travel app focused on Colombia.
+            </p>
+        </header>
+        
+        <!-- Image Gallery Carousel Section -->
+        <section class="mb-16 lg:mb-24">
+            <div class="flex space-x-8 overflow-x-auto snap-x snap-mandatory pb-4">
+                <!-- Placeholder for Image 1 -->
+                <div class="flex-none w-[90vw] sm:w-[50vw] md:w-[40vw] lg:w-[30vw] bg-gray-100 rounded-xl shadow-lg p-4 flex items-center justify-center min-h-[300px] sm:min-h-[400px] snap-center border-2 border-black border-opacity-20">
+                    <img src="public/images/Colombia-Explore-Images/AppLogo.png" alt="Placeholder for an affinity diagram visual representation." class="w-full max-w-2xl rounded-lg shadow-md">
+                </div>
+                <!-- Placeholder for Image 2 -->
+                <div class="flex-none w-[90vw] sm:w-[50vw] md:w-[40vw] lg:w-[30vw] bg-gray-100 rounded-xl shadow-lg p-4 flex items-center justify-center min-h-[300px] sm:min-h-[400px] snap-center border-2 border-black border-opacity-20">
+                    <img src="public/images/Colombia-Explore-Images/SearchPage.png" alt="Placeholder for an affinity diagram visual representation." class="w-full max-w-2xl rounded-lg shadow-md">
+                </div>
+                <!-- Placeholder for Image 3 -->
+                <div class="flex-none w-[90vw] sm:w-[50vw] md:w-[40vw] lg:w-[30vw] bg-gray-100 rounded-xl shadow-lg p-4 flex items-center justify-center min-h-[300px] sm:min-h-[400px] snap-center border-2 border-black border-opacity-20">
+                    <img src="public/images/Colombia-Explore-Images/BookingPage.png" alt="Placeholder for an affinity diagram visual representation." class="w-full max-w-2xl rounded-lg shadow-md">
+                </div>
+            </div>
+        </section>
+
+        <!-- Color Palette Section -->
+        <section class="mb-16 lg:mb-24">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-8 text-black text-center">Color Palette</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Color Swatch: Dark Red -->
+                <div class="bg-[#982838] p-8 rounded-xl shadow-lg transform transition-transform hover:scale-105 border-2 border-white border-opacity-20">
+                    <div class="text-white">
+                        <h3 class="text-2xl font-bold mb-2">Dark Red</h3>
+                        <p class="text-lg">#982838</p>
+                    </div>
+                </div>
+
+                <!-- Color Swatch: Medium Red -->
+                <div class="bg-[#D43A4F] p-8 rounded-xl shadow-lg transform transition-transform hover:scale-105 border-2 border-white border-opacity-20">
+                    <div class="text-white">
+                        <h3 class="text-2xl font-bold mb-2">Medium Red</h3>
+                        <p class="text-lg">#D43A4F</p>
+                    </div>
+                </div>
+
+                <!-- Color Swatch: Light Red -->
+                <div class="bg-[#F66679] p-8 rounded-xl shadow-lg transform transition-transform hover:scale-105 border-2 border-white border-opacity-20">
+                    <div class="text-white">
+                        <h3 class="text-2xl font-bold mb-2">Light Red</h3>
+                        <p class="text-lg">#F66679</p>
+                    </div>
+                </div>
+
+                <!-- Color Swatch: Pale Pink -->
+                <div class="bg-[#FDC1C8] p-8 rounded-xl shadow-lg transform transition-transform hover:scale-105 border-2 border-black border-opacity-20">
+                    <div class="text-black">
+                        <h3 class="text-2xl font-bold mb-2">Pale Pink</h3>
+                        <p class="text-lg">#FDC1C8</p>
+                    </div>
+                </div>
+
+                <!-- Color Swatch: White -->
+                <div class="bg-gray-100 p-8 rounded-xl shadow-lg transform transition-transform hover:scale-105 border-2 border-black border-opacity-20">
+                    <div class="text-black">
+                        <h3 class="text-2xl font-bold mb-2">White</h3>
+                        <p class="text-lg">#FFFFFF</p>
+                    </div>
+                </div>
+
+                <!-- Color Swatch: Dark Gray -->
+                <div class="bg-[#303030] p-8 rounded-xl shadow-lg transform transition-transform hover:scale-105 border-2 border-white border-opacity-20">
+                    <div class="text-white">
+                        <h3 class="text-2xl font-bold mb-2">Dark Gray</h3>
+                        <p class="text-lg">#303030</p>
+                    </div>
+                </div>
+
+                <!-- Color Swatch: Light Gray -->
+                <div class="bg-[#A8A8A8] p-8 rounded-xl shadow-lg transform transition-transform hover:scale-105 border-2 border-black border-opacity-20">
+                    <div class="text-black">
+                        <h3 class="text-2xl font-bold mb-2">Light Gray</h3>
+                        <p class="text-lg">#A8A8A8</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Typography Section -->
+        <section class="mb-16 lg:mb-24">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-8 text-black text-center">Typography</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Font Card: Lobster -->
+                <div class="bg-gray-100 p-8 rounded-xl shadow-lg border-2 border-black border-opacity-20">
+                    <h3 class="font-lobster text-4xl text-black mb-2">Lobster</h3>
+                    <p class="text-gray-600 font-bold mb-4">Display Font</p>
+                    <p class="text-gray-700">
+                        Purpose: Provides a playful and unique brand identity.
+                    </p>
+                </div>
+
+                <!-- Font Card: Inter -->
+                <div class="bg-gray-100 p-8 rounded-xl shadow-lg border-2 border-black border-opacity-20">
+                    <h3 class="font-inter text-4xl font-bold text-black mb-2">Inter</h3>
+                    <p class="text-gray-600 font-bold mb-4">UI Font</p>
+                    <p class="text-gray-700">
+                        Purpose: A highly readable sans-serif for key UI labels and headlines.
+                    </p>
+                </div>
+
+                <!-- Font Card: Roboto -->
+                <div class="bg-gray-100 p-8 rounded-xl shadow-lg border-2 border-black border-opacity-20">
+                    <h3 class="font-roboto text-4xl font-bold text-black mb-2">Roboto</h3>
+                    <p class="text-gray-600 font-bold mb-4">Body & Sub-headings</p>
+                    <p class="text-gray-700">
+                        Purpose: A versatile and legible font ideal for body text and captions.
+                    </p>
+                </div>
+
+                <!-- Font Card: Poppins -->
+                <div class="bg-gray-100 p-8 rounded-xl shadow-lg border-2 border-black border-opacity-20">
+                    <h3 class="font-poppins text-4xl font-bold text-black mb-2">Poppins</h3>
+                    <p class="text-gray-600 font-bold mb-4">Secondary UI Font</p>
+                    <p class="text-gray-700">
+                        Purpose: A geometric sans-serif that complements the clean aesthetic.
+                    </p>
+                </div>
+
+                <!-- Font Card: Montserrat -->
+                <div class="bg-gray-100 p-8 rounded-xl shadow-lg border-2 border-black border-opacity-20">
+                    <h3 class="font-montserrat text-4xl font-bold text-black mb-2">Montserrat</h3>
+                    <p class="text-gray-600 font-bold mb-4">Headlines & Labels</p>
+                    <p class="text-gray-700">
+                        Purpose: Provides a strong, geometric structure and sense of stability.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer/Conclusion -->
+        <footer class="text-center text-gray-700 text-sm mt-16">
+            <p>&copy; 2025 Andres Chacon. All rights reserved.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
